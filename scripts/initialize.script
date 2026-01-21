@@ -1,0 +1,14 @@
+Create Spacecraft Rapid0;
+
+GMAT DefaultSC.DateFormat = UTCGregorian;
+GMAT DefaultSC.Epoch = '01 Jun 2026 12:00:00.000';
+GMAT DefaultSC.CoordinateSystem = EarthMJ2000Eq;
+GMAT DefaultSC.DisplayStateType = Keplerian;
+GMAT DefaultSC.SMA = 6800;
+GMAT DefaultSC.ECC = 0.0001;
+GMAT DefaultSC.INC = 98;
+GMAT DefaultSC.RAAN = 0;
+GMAT DefaultSC.AOP = 0;
+GMAT DefaultSC.TA = 0;
+
+BeginMissionSequence;
